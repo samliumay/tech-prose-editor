@@ -86,6 +86,7 @@ PANGRAM_API_KEY="..." python3 scripts/pangram_audit.py bulk before.md after.md
 - **`humanizer_score` jumped > 0.01 (or > 3x baseline):** You synonym-swapped or lightly paraphrased LLM prose. Revert the surface paraphrase; either delete fluff cleanly (Mode A) or switch to an author-written draft (Mode B).
 - **Mode A target:** Word count down 20–40%, zero dropped technical facts, and `humanizer_score < 0.005`. Do not chase `fraction_human` on an LLM-authored draft.
 - **Mode B target:** `fraction_human` preserved close to the raw author draft (`>= 0.90` on pure human prose) and `humanizer_score ~ 0.000`. If a specific `windows[]` segment flips to `AI-Assisted` or `AI-Generated`, check the diff on that exact window—an LLM-written sentence or glue paragraph likely crept in.
+- **Short-text & entity-confounder caveat (`50–249` words):** Single-window short texts sit closer to the decision boundary and remain sensitive to post-2022 temporal/entity shortcuts (public Pangram 4.2 ablations showed replacing `"Claude"` → `"Chrome"` flipped a 206-word post from `100% AI` to `100% Human`, and replacing `"Grammarly"` → `"Claude"` flipped archived 2017/2021 human posts toward `AI`). If a genuinely human-written `< 250`-word AI/dev snippet or abstract gets flagged, audit it inside its full `500+`-word section or run an entity-swap sensitivity check before assuming an edit leaked LLM prose.
 
 ### Live Validation Reference (Pangram 4.2 Bulk Test)
 
