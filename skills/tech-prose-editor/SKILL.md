@@ -1,6 +1,6 @@
 ---
 name: tech-prose-editor
-description: Edit technical READMEs, engineering blogs, docs, and release notes for crisp reader clarity (Mode A: Anti-Slop) or preserve authentic author voice and Pangram human-authorship signal (Mode B: Author-Seeded Minimum-Diff Copy-Edit). Empirically grounded in Pangram 4.2 ablations (showing lexical synonym-swapping spikes humanizer_score 16.2x with zero fraction_human gain). Use when asked to clean up a README, tighten a blog post or technical doc, strip AI filler from docs, fix typos/grammar without losing human voice, or audit technical prose with Pangram 4.2.
+description: "Edit technical READMEs, engineering blogs, docs, and release notes for crisp reader clarity (Mode A: Anti-Slop) or preserve authentic author voice and Pangram human-authorship signal (Mode B: Author-Seeded Minimum-Diff Copy-Edit). Empirically grounded in Pangram 4.2 ablations (showing lexical synonym-swapping spikes humanizer_score 16.2x with zero fraction_human gain). Use when asked to clean up a README, tighten a blog post or technical doc, strip AI filler from docs, fix typos/grammar without losing human voice, or audit technical prose with Pangram 4.2."
 ---
 
 # tech-prose-editor: Evidence-Based Technical Prose & README Editor
